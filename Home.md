@@ -9,10 +9,10 @@ Integrantes:
 * Daniel
 * Isabela
 
-## Grupo 2: (nome do grupo)
+## Grupo 2: Vanguarda Digital
 Integrantes:
-* Fulano
-* Beltrano 
-* Ciclano
-
+* Madu
+* Jhonatan 
+* Tati
+* João Pedro
 
