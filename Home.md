@@ -2,11 +2,12 @@
 
 professor orientador: Edney Rossi
 
-## Grupo 1: (nome do grupo)
+## Grupo 1: Pisquinha e os piscantes
 Integrantes:
-* Fulano
-* Beltrano 
-* Ciclano
+* Gustavo
+* Vinicius
+* Daniel
+* Isabela
 
 ## Grupo 2: (nome do grupo)
 Integrantes:
