@@ -15,7 +15,7 @@ Integrantes:
 
 ## Grupo 2: Vanguarda Digital
 
-* Tema:
+* Tema: Acessibilidade digital em jogos
 * link TCC:
 
 Integrantes:
