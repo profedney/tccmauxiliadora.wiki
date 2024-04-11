@@ -5,6 +5,7 @@ professor orientador: Edney Rossi
 ## Grupo 1: Pisquinha e os piscantes
 
 * Tema:
+* link TCC:
 
 Integrantes:
 * Gustavo
@@ -15,6 +16,7 @@ Integrantes:
 ## Grupo 2: Vanguarda Digital
 
 * Tema:
+* link TCC:
 
 Integrantes:
 * Madu
