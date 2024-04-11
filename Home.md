@@ -3,6 +3,9 @@
 professor orientador: Edney Rossi
 
 ## Grupo 1: Pisquinha e os piscantes
+
+* Tema:
+
 Integrantes:
 * Gustavo
 * Vinicius
@@ -10,6 +13,9 @@ Integrantes:
 * Isabela
 
 ## Grupo 2: Vanguarda Digital
+
+* Tema:
+
 Integrantes:
 * Madu
 * Jhonatan 
