@@ -20,6 +20,6 @@ Integrantes:
 
 Integrantes:
 * Madu
-* Jhonatan 
+* Jhonathan 
 * Tatiane
 
