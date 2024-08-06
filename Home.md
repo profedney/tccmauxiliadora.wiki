@@ -23,3 +23,136 @@ Integrantes:
 * Jhonathan 
 * Tatiane
 
+Estrutura do TCC com os conteúdos obrigatórios e opcionais, segundo a ABNT:
+
+### Capa
+
+### Folha de Rosto
+
+### Folha de Aprovação
+
+### Dedicatória (opcional)
+
+### Agradecimentos (opcional)
+
+### Epígrafe (opcional)
+
+### Resumo
+Apresentação sucinta dos objetivos, metodologia, resultados e conclusões do trabalho. Deve ter no máximo 500 palavras.
+
+### Abstract
+Versão em inglês do resumo, respeitando as mesmas diretrizes.
+
+### Sumário
+Lista de todos os capítulos e seções do trabalho, com suas respectivas páginas.
+
+---
+
+### Introdução
+- **Apresentação do Projeto**
+  - Breve descrição do que será abordado.
+- **Objetivos**
+  - Objetivo geral
+  - Objetivos específicos
+- **Justificativa**
+  - Importância do tema e relevância do estudo
+- **Metodologia**
+  - Métodos e técnicas utilizados para a realização do projeto
+
+### Fundamentação Teórica
+
+1. **História dos Jogos de Visual Novel**
+   - Origem e evolução dos visual novels
+   - Principais características e elementos narrativos
+   - Exemplos notáveis e influências culturais
+
+2. **Teoria dos Jogos e Narrativas Interativas**
+   - Fundamentos de game design
+   - Tipos de narrativas em jogos
+   - Estrutura de histórias ramificadas
+
+3. **Ferramentas e Tecnologias Utilizadas**
+   - Linguagem de programação Python
+   - Engine Ren'Py: recursos e funcionalidades
+   - Outras ferramentas complementares (edição de imagens, sons, etc.)
+
+4. **Planejamento e Gestão de Projetos em Desenvolvimento de Jogos**
+   - Metodologias ágeis aplicadas ao desenvolvimento de jogos
+   - Cronograma e divisão de tarefas
+   - Ferramentas de gerenciamento de projetos
+
+5. **Design de Personagens e Cenários**
+   - Conceitos básicos de design de personagens
+   - Criação e desenvolvimento de cenários
+   - Importância do visual na imersão do jogador
+
+6. **Aspectos Sonoros em Visual Novels**
+   - Função da música e efeitos sonoros
+   - Técnicas de implementação de áudio no Ren'Py
+   - Exemplos de trilhas sonoras impactantes
+
+7. **Experiência do Usuário (UX) em Jogos Interativos**
+   - Conceitos de UX e sua aplicação em jogos
+   - Testes de usabilidade e feedback dos jogadores
+   - Melhorias baseadas na experiência do usuário
+
+### Desenvolvimento Prático
+
+8. **Concepção da História e Desenvolvimento do Roteiro**
+   - Sinopse e principais arcos narrativos
+   - Criação de diálogos e escolhas
+   - Desenvolvimento de múltiplos finais
+
+9. **Implementação do Jogo com Ren'Py: Estrutura Básica**
+   - Configuração inicial do projeto
+   - Implementação do script básico
+   - Estruturação de menus e interface
+
+10. **Desenvolvimento de Personagens e Animações**
+    - Criação de sprites e animações
+    - Integração de personagens no jogo
+    - Desenvolvimento de interações dinâmicas
+
+11. **Desenvolvimento de Cenários e Ambientes**
+    - Criação e importação de cenários
+    - Implementação de transições e efeitos visuais
+    - Configuração de ambientes interativos
+
+12. **Programação de Eventos e Escolhas**
+    - Implementação de ramificações na história
+    - Programação de eventos e gatilhos
+    - Desenvolvimento de consequências das escolhas
+
+13. **Implementação de Áudio e Música**
+    - Integração de trilhas sonoras e efeitos sonoros
+    - Sincronização de áudio com eventos do jogo
+    - Ajustes de volume e mixagem
+
+14. **Testes, Debugging e Otimização**
+    - Métodos de teste e depuração de código
+    - Correção de bugs e melhorias
+    - Preparação para a apresentação final
+
+### Conclusão
+- **Síntese dos Resultados**
+  - Resumo dos principais resultados alcançados
+- **Dificuldades e Desafios**
+  - Problemas enfrentados e como foram solucionados
+- **Sugestões para Trabalhos Futuros**
+  - Possíveis melhorias e futuras pesquisas
+
+### Referências
+- **Referências Bibliográficas**
+  - Listagem de todas as fontes citadas no trabalho, conforme normas da ABNT
+
+### Anexos (opcional)
+- **Apêndices**
+  - Documentos complementares elaborados pelo autor
+- **Anexos**
+  - Documentos complementares não elaborados pelo autor
+
+---
+
+Essa estrutura abrange todos os elementos exigidos pela ABNT e garante que o trabalho esteja bem organizado e completo.
+
+
