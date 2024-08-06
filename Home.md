@@ -21,6 +21,5 @@ Integrantes:
 Integrantes:
 * Madu
 * Jhonatan 
-* Tati
-* João Pedro
+* Tatiane
 
