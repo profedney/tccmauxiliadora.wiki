@@ -2,10 +2,10 @@
 
 professor orientador: Edney Rossi
 
-## Grupo 1: Pisquinha e os piscantes
+## Grupo 1: Pisquinha e os Piscantes
 
-* Tema:
-* link TCC: 
+* Tema: Rotten Carnis: Continuação
+* link TCC: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 
 Integrantes:
 * Gustavo
