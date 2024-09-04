@@ -17,6 +17,7 @@ Integrantes:
 
 * Tema: Lucky: A Jornada do Valor
 * link TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
+* Roteiro: https://docs.google.com/document/d/1JXNqP6wyQVZXl0VxUm3BTD5fZBihaGnRx-frKA-P0vA/edit?usp=sharing
 
 Integrantes:
 * Madu
