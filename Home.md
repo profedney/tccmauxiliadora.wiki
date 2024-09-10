@@ -6,7 +6,7 @@ professor orientador: Edney Rossi
 
 * Tema: Rotten Carnis: Continuação
 * link TCC: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
-* Jogo TCC: https://drive.google.com/file/d/1_omnjC375ysxBGb0Z08akCMY3xEzgsBv/view?usp=sharing
+* Jogo TCC: https://drive.google.com/file/d/1pUocI2HAFlFX7pJIlI4rcI-8ENH1c36j/view?usp=sharing
 
 Integrantes:
 * Gustavo
