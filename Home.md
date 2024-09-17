@@ -20,6 +20,7 @@ Integrantes:
 * link TCC: https://drive.google.com/file/d/134fmyum9W4TfgOEG8FgN_O0xRj8rbNY5/view?usp=sharing
 * Roteiro: https://docs.google.com/document/d/1H7HtRS3KFAzLFeKG0CTxae6cGzmvu_8G5XRodjpn8uw/edit?usp=sharing
 * Kanban: https://trello.com/invite/b/66e9712de9987afa045c9264/ATTI3906a001beeda466364635b1c09ea92fBBAAC379/tcc-lucky-a-jornada-do-valor
+* Fluxograma: https://github.com/maducz/fluxogramalucky 
 
 Integrantes:
 * Madu
