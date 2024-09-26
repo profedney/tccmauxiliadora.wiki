@@ -5,7 +5,7 @@ professor orientador: Edney Rossi
 ## Grupo 1: Pisca e os Piscantes
 
 * Tema: Rotten Carnis: Continuação
-* link TCC: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
+* link TCC: [Questões Deep Web: OK](https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing)
 * Jogo TCC: https://drive.google.com/file/d/1MknKRERZCyXkLDT86DZXbWug7YQnoDXp/view?usp=sharing
 * Kanban: https://trello.com/b/ZKoH80qO/tcc-pisca-e-os-piscantes
 * Fluxograma: https://github.com/Vinicius-X/FluxogramaTCC
