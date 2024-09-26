@@ -24,7 +24,7 @@ Integrantes:
 * Fluxograma: https://github.com/maducz/fluxogramalucky 
 
 Integrantes:
-* Madu
+* Maria Eduarda
 * Jhonathan 
 * Tatiane
 
