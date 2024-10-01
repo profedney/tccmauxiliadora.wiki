@@ -24,6 +24,7 @@ Integrantes:
 * Roteiro: https://docs.google.com/document/d/1H7HtRS3KFAzLFeKG0CTxae6cGzmvu_8G5XRodjpn8uw/edit?usp=sharing
 * Kanban: https://trello.com/invite/b/66e9712de9987afa045c9264/ATTI3906a001beeda466364635b1c09ea92fBBAAC379/tcc-lucky-a-jornada-do-valor
 * Fluxograma: https://github.com/maducz/fluxogramalucky 
+* Script: https://drive.google.com/file/d/1hb6q8eFRbjy8WHEpOCzzXl2ySKC34XTl/view?usp=sharing
 
 Integrantes:
 * Maria Eduarda
