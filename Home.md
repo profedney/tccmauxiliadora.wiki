@@ -5,6 +5,7 @@ professor orientador: Edney Rossi
 ## Grupo 1: Pisca e os Piscantes
 
 * Tema: Rotten Carnis: Continuação
+* Data da Apresentação: 21/11
 * Horário: 10:30h - 10:50h 
 * link TCC: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 * Jogo TCC: https://drive.google.com/file/d/1MknKRERZCyXkLDT86DZXbWug7YQnoDXp/view?usp=sharing
@@ -19,6 +20,7 @@ Integrantes:
 ## Grupo 2: Vanguarda Digital
 
 * Tema: Lucky: A Jornada do Valor
+* Dia da Apresenta: 21/11
 * Horário: 11:15h - 11:35h
 * Link TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Jogo (Repositório): https://github.com/Tatianemun/TCC-Lucky
