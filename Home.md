@@ -19,6 +19,7 @@ Integrantes:
 ## Grupo 2: Vanguarda Digital
 
 * Tema: Lucky: A Jornada do Valor
+* Horário: 11:15h - 11:35h
 * Link TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Jogo (Repositório): https://github.com/Tatianemun/TCC-Lucky
 * Jogo TCC: https://drive.google.com/file/d/134fmyum9W4TfgOEG8FgN_O0xRj8rbNY5/view?usp=sharing
