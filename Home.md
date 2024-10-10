@@ -20,7 +20,7 @@ Integrantes:
 ## Grupo 2: Vanguarda Digital
 
 * Tema: Lucky: A Jornada do Valor
-* Dia da Apresenta: 21/11
+* Dia da Apresentação: 21/11
 * Horário: 11:15h - 11:35h
 * Link TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Jogo (Repositório): https://github.com/Tatianemun/TCC-Lucky
