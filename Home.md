@@ -8,7 +8,7 @@ professor orientador: Edney Rossi
 * Data da Apresentação: 21/11
 * Horário: 10:30h - 10:50h 
 * link TCC: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
-* Jogo TCC: https://github.com/DanielVAraujo/Jogo-RenPy
+* Jogo TCC: https://github.com/DanielVAraujo/game
 * Kanban: https://trello.com/b/ZKoH80qO/tcc-pisca-e-os-piscantes
 * Fluxograma: https://github.com/Vinicius-X/FluxogramaTCC
 
