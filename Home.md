@@ -23,7 +23,7 @@ Integrantes:
 * Dia da Apresentação: 21/11
 * Horário: 11:15h - 11:35h
 * Link TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
-* Jogo (Repositório): https://github.com/Tatianemun/TCC-Lucky
+* Jogo (Repositório):https://github.com/Tatianemun/TCC--Lucky
 * Jogo TCC: https://drive.google.com/file/d/134fmyum9W4TfgOEG8FgN_O0xRj8rbNY5/view?usp=sharing
 * Roteiro: https://docs.google.com/document/d/1H7HtRS3KFAzLFeKG0CTxae6cGzmvu_8G5XRodjpn8uw/edit?usp=sharing
 * Kanban: https://trello.com/invite/b/66e9712de9987afa045c9264/ATTI3906a001beeda466364635b1c09ea92fBBAAC379/tcc-lucky-a-jornada-do-valor
