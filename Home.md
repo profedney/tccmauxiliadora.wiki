@@ -29,6 +29,7 @@ Integrantes:
 * Kanban: https://trello.com/invite/b/66e9712de9987afa045c9264/ATTI3906a001beeda466364635b1c09ea92fBBAAC379/tcc-lucky-a-jornada-do-valor
 * Fluxograma: https://github.com/maducz/fluxogramalucky 
 * Script: https://drive.google.com/file/d/1hb6q8eFRbjy8WHEpOCzzXl2ySKC34XTl/view?usp=sharing
+Pagina do jogo: https://maduucz.itch.io/a-jornada-de-lucky
 
 Integrantes:
 * Maria Eduarda
