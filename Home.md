@@ -11,6 +11,7 @@ professor orientador: Edney Rossi
 * Jogo TCC: https://github.com/DanielVAraujo/game
 * Kanban: https://trello.com/b/ZKoH80qO/tcc-pisca-e-os-piscantes
 * Fluxograma: https://github.com/Vinicius-X/FluxogramaTCC
+* Slides: https://prezi.com/view/UP9cFRUpMeSxJnLKOtq1/
 
 Integrantes:
 * Gustavo
