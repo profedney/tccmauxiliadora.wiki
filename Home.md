@@ -32,7 +32,7 @@ Integrantes:
 * Fluxograma: https://github.com/maducz/fluxogramalucky 
 * Script: https://drive.google.com/file/d/1hb6q8eFRbjy8WHEpOCzzXl2ySKC34XTl/view?usp=sharing
 * Pagina do jogo: https://maducz.github.io/AJornadadeLucky/
-* Ativ Python: https://github.com/[Tatianemun/Algoritmo-e-Fluxograma](https://github.com/Tatianemun/Algoritmo-e-Fluxograma)
+* Ativ Python: https://github.com/Tatianemun/Algoritmo-e-Fluxograma/
 
 Integrantes:
 * Maria Eduarda
