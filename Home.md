@@ -18,7 +18,8 @@
 * Kanban: https://trello.com/b/ZKoH80qO/tcc-pisca-e-os-piscantes
 * Fluxograma: https://github.com/Vinicius-X/FluxogramaTCC
 * Slides: https://prezi.com/view/UP9cFRUpMeSxJnLKOtq1/
-* Ativ Pyhton: https://github.com/Vinicius-X/Ativ_Python
+* Ativ Pyhton: https://github.com/Vinicius-X/vinicius-x.github.io
+* Loja: https://github.com/Vinicius-X/vinicius-x.github.io
 
 Integrantes:
 * Gustavo
