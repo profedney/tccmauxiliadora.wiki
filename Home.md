@@ -1,6 +1,11 @@
 # TCC Técnico em Informática escola Maria Auxiliadora
 
-professor orientador: Edney Rossi
+## Prof. Edney
+
+* Portfólio: https://edneyrossi.github.io/
+* Repositório Github: https://github.com/profedney/
+
+* Trabalhos de conclusão de Curso: https://github.com/profedney/tccmauxiliadora/wiki/
 
 ## Grupo 1: Pisca e os Piscantes
 
