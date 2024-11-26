@@ -6,7 +6,7 @@
 * Repositório Github: https://github.com/profedney/
 
 * Trabalhos de conclusão de Curso: https://github.com/profedney/tccmauxiliadora/wiki/
-* Ativ 3 - loja Virtual : 
+* Ativ 3 - loja Virtual : https://github.com/profedney/loja1
 
 ## Grupo 1: Pisca e os Piscantes
 
