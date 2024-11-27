@@ -39,12 +39,17 @@ Integrantes:
 * Fluxograma: https://github.com/maducz/fluxogramalucky 
 * Script: https://drive.google.com/file/d/1hb6q8eFRbjy8WHEpOCzzXl2ySKC34XTl/view?usp=sharing
 * Pagina do jogo: https://maducz.github.io/AJornadadeLucky/
-* Ativ Python: https://github.com/Tatianemun/Algoritmo-e-Fluxograma/
+
 
 Integrantes:
 * Maria Eduarda
+    Ativ Loja: Repositório: https://github.com/Tatianemun/loja/   Site: https://tatianemun.github.io/loja/
+
 * Jhonathan 
+
 * Tatiane
+    Ativ Python: https://github.com/Tatianemun/Algoritmo-e-Fluxograma/
+    Ativ Loja: Repositório: https://github.com/Tatianemun/loja/   Site: https://tatianemun.github.io/loja/
 
 Estrutura do TCC com os conteúdos obrigatórios e opcionais, segundo a ABNT:
 
