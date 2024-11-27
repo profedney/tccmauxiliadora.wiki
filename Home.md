@@ -53,6 +53,7 @@ Integrantes:
 
     Ativ Loja: Repositório: https://github.com/Tatianemun/loja/   Site: https://tatianemun.github.io/loja/
 
+
 Estrutura do TCC com os conteúdos obrigatórios e opcionais, segundo a ABNT:
 
 ### Capa
