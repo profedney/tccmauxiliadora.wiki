@@ -48,6 +48,7 @@ Integrantes:
 * Jhonathan 
 
 * Tatiane
+
     Ativ Python: https://github.com/Tatianemun/Algoritmo-e-Fluxograma/
     Ativ Loja: Repositório: https://github.com/Tatianemun/loja/   Site: https://tatianemun.github.io/loja/
 
